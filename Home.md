@@ -1,4 +1,6 @@
-#RoadMap
+La version 3 peut être testée sur [https://coopmaths.fr/v3](https://coopmaths.fr/v3)
+
+# RoadMap
 
 [Liste des fonctionnalités
 ](https://docs.google.com/spreadsheets/d/1fuXCzNlRXuPfhpwlvgWHpp-orGwRHmh57BzXiep00s8/edit#gid=0)

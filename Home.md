@@ -18,6 +18,10 @@ La version 3 peut être testée sur [https://coopmaths.fr/v3](https://coopmaths.
 - Vérifier exo.customResulatat
 - Un QCM après score n’efface pas les feedback au retour normal
 
+### Gestion des paramètres des exercices
+
+- 3A10 bugue
+
 ### Interface
 
 - Gestion de l'input en en-tête qui agrandit le div avec la liste des propositions

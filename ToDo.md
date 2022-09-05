@@ -1,0 +1,7 @@
+- Moteur de recherche (Maxime)
+- Polices (Sylvain)
+- Dark Mode (Sylvain)
+- Rendre le site responsive (Sylvain)
+- Debuguer Searchbar (Rémi)
+- URL et gestion de l'aléatoire (Rémi)
+- Exercices statiques (Rémi)

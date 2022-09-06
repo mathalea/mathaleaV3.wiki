@@ -1,6 +1,6 @@
 - Moteur de recherche (Maxime)
 - Polices (Sylvain)
-- Dark Mode (Sylvain)
+- ~~Dark Mode (Sylvain)~~
 - Rendre le site responsive (Sylvain)
 - Chip NEW ou MAJ si date de publication ou date de modification a moins de 30 jours (Sylvain)
 - ~~Debuguer Searchbar (Rémi)~~

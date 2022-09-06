@@ -4,5 +4,6 @@
 - Rendre le site responsive (Sylvain)
 - Chip NEW ou MAJ si date de publication ou date de modification a moins de 30 jours (Sylvain)
 - ~~Debuguer Searchbar (Rémi)~~
+- QCM Interactif (Rémi)
 - URL et gestion de l'aléatoire (Rémi)
 - Exercices statiques (Rémi)

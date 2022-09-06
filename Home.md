@@ -1,4 +1,4 @@
-La version 3 peut être testée sur [https://coopmaths.fr/v3](https://coopmaths.fr/v3)
+La version 3 peut être testée sur [https://coopmaths.fr/beta](https://coopmaths.fr/beta)
 
 # RoadMap
 
@@ -13,10 +13,8 @@ La version 3 peut être testée sur [https://coopmaths.fr/v3](https://coopmaths.
 - Gestion de this.aide
 - Gestion des différents boutons et modaux d'aides des exercices (cf 6I11)
 - Coups de pouce (cf 4A10)
-- Instrumenpoche
 - MG32
 - Vérifier exo.customResulatat
-- Un QCM après score n’efface pas les feedback au retour normal
 
 ### Gestion des paramètres des exercices
 
@@ -24,6 +22,5 @@ La version 3 peut être testée sur [https://coopmaths.fr/v3](https://coopmaths.
 
 ### Interface
 
-- Gestion de l'input en en-tête qui agrandit le div avec la liste des propositions
-- Exercices CAN non gérés et non triés
+- Pas responsive
 

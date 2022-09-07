@@ -15,6 +15,7 @@ La version 3 peut être testée sur [https://coopmaths.fr/beta](https://coopmath
 - Coups de pouce (cf 4A10)
 - MG32
 - Vérifier exo.customResulatat
+- 6N24
 
 ### Gestion des paramètres des exercices
 

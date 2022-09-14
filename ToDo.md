@@ -1,4 +1,4 @@
-- Moteur de recherche (Maxime)
+- ~~Moteur de recherche (Maxime)~~
 - Polices (Sylvain)
 - ~~Dark Mode (Sylvain)~~
 - Rendre le site responsive (Sylvain)

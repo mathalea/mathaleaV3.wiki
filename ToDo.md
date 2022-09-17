@@ -7,3 +7,4 @@
 - ~~QCM Interactif (Rémi)~~
 - ~~URL et gestion de l'aléatoire (Rémi)~~
 - Exercices statiques (Rémi)
+- Questions avec liste déroulante (Rémi)

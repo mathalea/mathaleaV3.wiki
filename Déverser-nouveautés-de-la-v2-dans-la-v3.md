@@ -2,6 +2,7 @@
 - Chercher les exercices qui auraient par erreurs deux références avec la regex `export const ref[\S\s\n]*export const ref`
 - Pour _Yohaku et _Rose, il faut remplacer la ligne `const engine = ComputeEngine` (et la remettre ensuite)
 - Revenir à la version commentée de IEPApp
+- S'assurer que les imports ont bien l'extension .js
 - Exécuter `ppm build:dicos`
 - Remettre les fichiers _Yohaku, _Rose, Alea2Iep en état
 - Écraser exercices de la v2 avec ceux de la v3 (qui auront les uuid)

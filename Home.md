@@ -16,6 +16,7 @@ La version 3 peut être testée sur [https://coopmaths.fr/beta](https://coopmath
 - MG32
 - Vérifier exo.customResulatat
 - 6N24
+- c3c13
 
 ### Gestion des paramètres des exercices
 

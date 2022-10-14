@@ -1,10 +1,19 @@
 - ~~Moteur de recherche (Maxime)~~
-- Polices (Sylvain)
+- ~~Polices (Sylvain)~~
 - ~~Dark Mode (Sylvain)~~
 - Rendre le site responsive (Sylvain)
-- Chip NEW ou MAJ si date de publication ou date de modification a moins de 30 jours (Sylvain)
+- ~~Chip NEW ou MAJ si date de publication ou date de modification a moins de 30 jours (Sylvain)~
 - ~~Debuguer Searchbar (Rémi)~~
 - ~~QCM Interactif (Rémi)~~
 - ~~URL et gestion de l'aléatoire (Rémi)~~
 - Exercices statiques (Rémi)
 - Questions avec liste déroulante (Rémi)
+
+### Diapo
+
+- Steps et nombre de questions (gérer pour que 30 questions rentrent) => Sylvain
+- Page d'accueil du diaporama avec réglages du multi-vues et durées par exercice (si plus d'un exercice)
+- Page de fin avec message et choix de l'affichage (croix pour masquer le modal et revenir à la question 1 en manuel),
+- Créer une vue avec la concaténation de tous les exercices en un seul exercice (avec numérotation continue et un switch que les énoncés, que la correction ou les 2)
+- Ajouter aux réglages de l'exercice le choix de la durée pour diaporama (undefined || 10) => Rémi
+- Afficher consigne => Sylvain

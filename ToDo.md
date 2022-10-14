@@ -17,3 +17,5 @@
 - Créer une vue avec la concaténation de tous les exercices en un seul exercice (avec numérotation continue et un switch que les énoncés, que la correction ou les 2)
 - Ajouter aux réglages de l'exercice le choix de la durée pour diaporama (undefined || 10) => Rémi
 - Afficher consigne => Sylvain
+- En mode manuel cacher le bouton play-pause et le timer
+- Temps (durationGlobal ou durations[currentQuestion]) en surimpression sur l'icône du chronomètre (ou rien si exercice par exercice)

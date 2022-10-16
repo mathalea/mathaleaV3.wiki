@@ -10,6 +10,7 @@ La version 3 peut être testée sur [https://coopmaths.fr/beta](https://coopmath
 ### Affichage des exercices
 
 - Certains exercices ne s'affichent pas (cf 4G12-1)
+- can5A01 (scratch)
 - Gestion de this.aide
 - Gestion des différents boutons et modaux d'aides des exercices (cf 6I11)
 - Coups de pouce (cf 4A10)

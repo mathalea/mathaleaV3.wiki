@@ -22,3 +22,8 @@
 - Afficher consigne => Sylvain
 - ~~En mode manuel cacher le bouton play-pause et le timer~~
 - Temps (durationGlobal ou durations[currentQuestion]) en surimpression sur l'icône du chronomètre (ou rien si exercice par exercice)
+
+### Statiques
+
+- Vérifier DNB 2022
+- Mettre en place une synchronisation automatique avec la v2

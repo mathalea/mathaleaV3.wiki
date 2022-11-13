@@ -19,6 +19,7 @@ La version 3 peut être testée sur [https://coopmaths.fr/beta](https://coopmath
 - Vérifier exo.customResulatat
 - 6N24
 - c3c13
+- 4L10-4, 3L11-9, 4L10-3 (lien avec maths et eval ?)
 
 ### Gestion des paramètres des exercices
 

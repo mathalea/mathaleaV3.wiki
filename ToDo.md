@@ -4,6 +4,7 @@
 - Gérer le this.comment
 - Faire une ébauche graphique de la sortie LaTeX
 - Gérer les tooltips avec sauts de ligne
+- Sur la page d'accueil, indiquer les nouveautés ou mettre un niveau « Nouveautés »
 
 ### Diapo
 

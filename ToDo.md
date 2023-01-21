@@ -27,5 +27,6 @@
 - Initialiser  la can avec le $globalOptions pour choice et shuffled
 - Sauvegarder le son préféré (url ou localStorage ?)
 - Dans Can, enlever les boutons d'actualisation
+- Gérer une graine différente par série en multivues pour pouvoir aléatoiriser qu'une série
 
 

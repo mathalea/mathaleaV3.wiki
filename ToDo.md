@@ -11,6 +11,7 @@
 - Exercices interactif : affichage du score (ex 3L11)
 - Terminer la gestion de l'affichage des aides
 - Bug : afficher la correction des exercices statiques (DNB)
+- QCM en ligne ou en colonne (voir https://coopmaths.fr/mathalea.html?ex=6N43-2,s=false,n=5,i=1&serie=cad6&v=exEtChoix&z=1)
 
 
 ### Diapo

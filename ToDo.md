@@ -1,15 +1,12 @@
-- Rendre le site responsive (Sylvain)
-- Gérer le this.comment
-- Faire une ébauche graphique de la sortie LaTeX
-- Gérer les tooltips avec sauts de ligne
-- Exercices interactif : cases à cocher, liste déroulante...
-- Terminer la gestion de l'affichage des aides
-- Bug : afficher la correction des exercices statiques (DNB)
-- QCM en ligne ou en colonne (voir https://coopmaths.fr/mathalea.html?ex=6N43-2,s=false,n=5,i=1&serie=cad6&v=exEtChoix&z=1)
-- Vérifier le refresh du navigateur sur la page d'aperçu du diaporama
-- Sauvegarder le son préféré (url ou localStorage ?)
-
-
+* Rendre le site responsive (Sylvain)
+* Gérer le this.comment
+* Faire une ébauche graphique de la sortie LaTeX
+* Gérer les tooltips avec sauts de ligne
+* Exercices interactif : cases à cocher, liste déroulante...
+* Terminer la gestion de l'affichage des aides
+* QCM en ligne ou en colonne (voir https://coopmaths.fr/mathalea.html?ex=6N43-2,s=false,n=5,i=1&serie=cad6&v=exEtChoix&z=1)
+* Vérifier le refresh du navigateur sur la page d'aperçu du diaporama
+* Sauvegarder le son préféré (url ou localStorage ?)
 * Ajouter zoom à la page CAN
 * Sur la page d'accueil du diapo, prévoir un défilement manuel avec checkbox
 * Ajouter une vue exercice par exercice dans des onglets (vue eval de la v2) : dans un modal, proposer le titre, le mode d'affichage (page unique, exo par exo, question par question), visibilité correction, interactif, feuille statique ou pas  
@@ -35,6 +32,7 @@
 * ~~En mode diaporama, affiche-t-on « question ou correction » ou « question et correction » ?~~  
   *Implémentation sur le bouton Correction d'un cycle  d'affichage Question → Question+Correction → Correction*
 * ~~Débuguer défilement manuel~~
+* ~~Bug : afficher la correction des exercices statiques (DNB)~~
 
 ### Exercices statiques
 

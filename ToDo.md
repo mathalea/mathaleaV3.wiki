@@ -36,3 +36,6 @@
   *Implémentation sur le bouton Correction d'un cycle  d'affichage Question → Question+Correction → Correction*
 * ~~Débuguer défilement manuel~~
 
+### Exercices statiques
+
+- Les annales de CRPE post 2022 ont un fond transparent. Est-ce qu'on garde ainsi ?

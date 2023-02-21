@@ -55,7 +55,7 @@
   *Le choix de mettre des cartons et/ou de mettre un son entre les questions est sauvegardé dans l'URL*
 * ~~Dans Can, enlever les boutons d'actualisation~~
 * Exercices interactif : cases à cocher, liste déroulante...
-* Exercices interactif : affichage du score (ex 3L11)
+* ~~Exercices interactif : affichage du score (ex 3L11)~~
 * Affichage des aides
 * Bug : afficher la correction des exercices statiques (DNB)
 * ~~Refactorisation de la gestion des couleurs~~  

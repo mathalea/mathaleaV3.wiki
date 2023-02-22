@@ -2,13 +2,10 @@
 * Gérer le this.comment
 * Faire une ébauche graphique de la sortie LaTeX
 * Gérer les tooltips avec sauts de ligne
-* Exercices interactif : cases à cocher, liste déroulante...
 * Terminer la gestion de l'affichage des aides
-* QCM en ligne ou en colonne (voir https://coopmaths.fr/mathalea.html?ex=6N43-2,s=false,n=5,i=1&serie=cad6&v=exEtChoix&z=1)
 * Vérifier le refresh du navigateur sur la page d'aperçu du diaporama
 * Sauvegarder le son préféré (url ou localStorage ?)
 * Ajouter zoom à la page CAN
-* Sur la page d'accueil du diapo, prévoir un défilement manuel avec checkbox
 * Ajouter une vue exercice par exercice dans des onglets (vue eval de la v2) : dans un modal, proposer le titre, le mode d'affichage (page unique, exo par exo, question par question), visibilité correction, interactif, feuille statique ou pas  
   Revoir barre navigation.   
   Dans le modal, possibilité d'avoir le lien et le QR-Code
@@ -16,6 +13,7 @@
 * Vérifier le refresh du navigateur sur la page d'aperçu du diaporama  
   MAJ => le bouton refresh dans la vue can efface le store et la page est donc vide : à réparer
 * Bouton « Nouvelles données » sur l'aperçu
+* Affichage dans Moodle avec enregistrement du score
 * ~~Diaporama, barre de progression à rendre smooth~~  
   *Ajouté directement au style du div une transition basée sur la variable* `currentDuration` *et liée à* `width`
 * ~~Initialiser  la can avec le $globalOptions pour choice et shuffled~~
@@ -33,6 +31,8 @@
   *Implémentation sur le bouton Correction d'un cycle  d'affichage Question → Question+Correction → Correction*
 * ~~Débuguer défilement manuel~~
 * ~~Bug : afficher la correction des exercices statiques (DNB)~~
+* ~~QCM en ligne ou en colonne (voir https://coopmaths.fr/mathalea.html?ex=6N43-2,s=false,n=5,i=1&serie=cad6&v=exEtChoix&z=1)~~
+* ~~Exercices interactif : cases à cocher, liste déroulante...~~
 
 ### Exercices statiques
 

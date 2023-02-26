@@ -6,10 +6,7 @@
 * Vérifier le refresh du navigateur sur la page d'aperçu du diaporama
 * Sauvegarder le son préféré (url ou localStorage ?)
 * Ajouter zoom à la page CAN
-* Ajouter une vue exercice par exercice dans des onglets (vue eval de la v2) : dans un modal, proposer le titre, le mode d'affichage (page unique, exo par exo, question par question), visibilité correction, interactif, feuille statique ou pas  
-  Revoir barre navigation.   
-  Dans le modal, possibilité d'avoir le lien et le QR-Code
-* Ajouter une vue question par question dans des onglets (diaporama en vue interactive, vue can de la v2)
+* Dans le modal pour la vue élève ajouter le lien (crypté) et le QR-Code
 * Vérifier le refresh du navigateur sur la page d'aperçu du diaporama  
   MAJ => le bouton refresh dans la vue can efface le store et la page est donc vide : à réparer
 * Bouton « Nouvelles données » sur l'aperçu
@@ -33,6 +30,9 @@
 * ~~Bug : afficher la correction des exercices statiques (DNB)~~
 * ~~QCM en ligne ou en colonne (voir https://coopmaths.fr/mathalea.html?ex=6N43-2,s=false,n=5,i=1&serie=cad6&v=exEtChoix&z=1)~~
 * ~~Exercices interactif : cases à cocher, liste déroulante...~~
+~~Ajouter une vue exercice par exercice dans des onglets (vue eval de la v2) : dans un modal, proposer le titre, le mode d'affichage (page unique, exo par exo, question par question), visibilité correction, interactif, feuille statique ou pas  
+  Revoir barre navigation.~~  
+* ~~Ajouter une vue question par question dans des onglets (diaporama en vue interactive, vue can de la v2)~~
 
 ### Exercices statiques
 

@@ -17,6 +17,7 @@ La version 3 peut être testée sur [https://coopmaths.fr/beta](https://coopmath
 - MG32
 - Vérifier exo.customResulatat
 - 1E15 (xCas)
+- exercice cliquePoint en vue élève
 - timeStamp pour les exercices avec aide
 
 # Propositions d'améliorations

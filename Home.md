@@ -19,6 +19,8 @@ La version 3 peut être testée sur [https://coopmaths.fr/beta](https://coopmath
 - 1E15 (xCas)
 - exercice cliquePoint en vue élève
 - timeStamp pour les exercices avec aide
+- 3F13-1 en vue élève
+- Tous les exercices qui utilisent this.contenu plutôt que la liste des questions
 
 # Propositions d'améliorations
 

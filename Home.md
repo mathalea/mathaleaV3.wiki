@@ -25,7 +25,6 @@ La version 3 peut être testée sur [https://coopmaths.fr/beta](https://coopmath
 ### Recherche
 
 - Les écritures mathématiques ne sont pas rendues par KaTeX
-- Certains exercices apparaissent en doublon comme 6G51-1
 
 # Propositions d'améliorations
 

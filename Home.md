@@ -22,6 +22,11 @@ La version 3 peut être testée sur [https://coopmaths.fr/beta](https://coopmath
 - 3F13-1 en vue élève
 - Tous les exercices qui utilisent this.contenu plutôt que la liste des questions
 
+### Recherche
+
+- Les écritures mathématiques ne sont pas rendues par KaTeX
+- Certains exercices apparaissent en doublon comme 6G51-1
+
 # Propositions d'améliorations
 
 ### Vue élève

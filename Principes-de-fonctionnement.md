@@ -1,6 +1,6 @@
 # url
 
-Les paramètres pour un exercice (les exercices sont séparés par le &uuid ou le &if)
+Les paramètres pour un exercice (les exercices sont séparés par le premier &uuid ou le premier &id rencontré)
 
 - uuid : identifiant éternel d'un exercice
 - id : identifiant dépendant du référentiel actuel, il n'est utilisé qu'en cas d'absence de l'uuid
@@ -14,7 +14,15 @@ Les paramètres pour un exercice (les exercices sont séparés par le &uuid ou l
 
 Les paramètres globaux
 
+- v : pour la vue (eleve, diaporama, latex...)
 - dGlobal : temps identique pour tous les exercices du diaporama
+- nbVues : nombre de vues pour le diaporama
+- shuffle : ordre aléatoire pour le diaporama
+- choice : nombre de questions à tirer au sort pour le diaporama
+- trans : carton de transition pour le diaporama
+- sound : son pour le diaporama
+- es : réglages pour la vue élève avec un caractère par réglage presMode|setInteractive|isSolutionAccessible|isInteractiveFree
+- title : titre pour la vue élève
 
 # Json
 

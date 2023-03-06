@@ -1,3 +1,21 @@
+# url
+
+Les paramètres pour un exercice (les exercices sont séparés par le &uuid ou le &if)
+
+- uuid : identifiant éternel d'un exercice
+- id : identifiant dépendant du référentiel actuel, il n'est utilisé qu'en cas d'absence de l'uuid
+- s, s2, s3, s4 : les sup de l'exercice pour le paramétrage
+- n : nombre de questions
+- alea : clé pour l'aléatoire de l'exercice
+- i : interactif ou pas
+- cd : correction détaillée ou pas
+- cols : nombre de colonnes
+- d : durée pour le diaporama
+
+Les paramètres globaux
+
+- dGlobal : temps identique pour tous les exercices du diaporama
+
 # Json
 
 - referentiel2022.json (généré par buildJson) pour le menu arborescent avec la liste de tous les exercices

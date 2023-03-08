@@ -1,8 +1,8 @@
-Les deux lignes ci-dessous sont obligatoires et sont à remplir par le développeur.
+Les deux lignes ci-dessous sont à remplir par le développeur.
 
 
 ```js
-export const ref = '3G20'
+export const ref = '3G20' // En cas d'absence, l'exercice ne sera pas présent dans les menus
 export const uuid = '4efg'
 ```
 
@@ -15,3 +15,5 @@ Seuls les exercices rangés dans les niveaux peuvent être exécutés. On n'util
 Pour essayer un exercice en cours de développement, il suffit de lui mettre un uuid et de mettre ?uuid=... dans l'url.
 
 Pour cacher un exercice, il suffit de ne pas lui mettre de ref.
+
+Après avoir créé un fichier aven un uuid ou lorsqu'on met à jour la ref, le titre ou la date, il faut faire `pnpm build:dicos` pour mettre à jour les références de l'exercice.

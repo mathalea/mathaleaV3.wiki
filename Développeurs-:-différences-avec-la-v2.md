@@ -1,3 +1,12 @@
+# Principe général
+
+ - On clone le dépôt.
+ - On exécute `pnpm install` pour mettre à jour toutes les dépendances.
+ - On exécute `pnpm start` pour tester le site en local.
+ - On exécute `pnpm build:dicos` après la création d'un nouvel exercice
+
+# En-tête des fichiers
+
 Les deux lignes ci-dessous sont à remplir par le développeur.
 
 

@@ -11,6 +11,7 @@
   MAJ => le bouton refresh dans la vue can efface le store et la page est donc vide : à réparer
 * Bouton « Nouvelles données » sur l'aperçu
 * Affichage dans Moodle avec enregistrement du score
+* Vérifier intervalle dans le format interactif des questions MathLive
 * ~~Diaporama, barre de progression à rendre smooth~~  
   *Ajouté directement au style du div une transition basée sur la variable* `currentDuration` *et liée à* `width`
 * ~~Initialiser  la can avec le $globalOptions pour choice et shuffled~~

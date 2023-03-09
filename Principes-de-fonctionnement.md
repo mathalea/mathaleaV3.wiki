@@ -1,28 +1,28 @@
 # url
 
-Les paramètres pour un exercice (les exercices sont séparés par le premier &uuid ou le premier &id rencontré)
+Les paramètres pour un exercice (les exercices sont séparés par le premier `&uuid` ou le premier `&id` rencontré)
 
-- uuid : identifiant éternel d'un exercice
-- id : identifiant dépendant du référentiel actuel, il n'est utilisé qu'en cas d'absence de l'uuid
-- s, s2, s3, s4 : les sup de l'exercice pour le paramétrage
-- n : nombre de questions
-- alea : clé pour l'aléatoire de l'exercice
-- i : interactif ou pas
-- cd : correction détaillée ou pas
-- cols : nombre de colonnes
-- d : durée pour le diaporama
+- `uuid` : identifiant éternel d'un exercice
+- `id` : identifiant dépendant du référentiel actuel, il n'est utilisé qu'en cas d'absence de l'uuid
+- `s`, `s2`, `s3`, `s4` : les paramètres de l'exercice
+- `n` : nombre de questions
+- `alea` : clé pour l'aléatoire de l'exercice
+- `i` : interactif ou pas
+- `cd` : correction détaillée ou pas
+- `cols` : nombre de colonnes
+- `d` : durée pour le diaporama
 
 Les paramètres globaux
 
-- v : pour la vue (eleve, diaporama, latex...)
-- dGlobal : temps identique pour tous les exercices du diaporama
-- nbVues : nombre de vues pour le diaporama
-- shuffle : ordre aléatoire pour le diaporama
-- choice : nombre de questions à tirer au sort pour le diaporama
-- trans : carton de transition pour le diaporama
-- sound : son pour le diaporama
-- es : réglages pour la vue élève avec un caractère par réglage presMode|setInteractive|isSolutionAccessible|isInteractiveFree
-- title : titre pour la vue élève
+- `v` : pour la vue (eleve, diaporama, latex...)
+- `dGlobal` : temps identique pour tous les exercices du diaporama (a la priorité sur le paramètre d'exercice `d`)
+- `nbVues` : nombre de vues pour le diaporama
+- `shuffle` : ordre aléatoire pour le diaporama
+- `choice` : nombre de questions à tirer au sort pour le diaporama
+- `trans` : carton de transition pour le diaporama
+- `sound` : son pour le diaporama
+- `es` : réglages pour la vue élève avec un caractère par réglage presMode|setInteractive|isSolutionAccessible|isInteractiveFree
+- `title` : titre pour la vue élève
 
 # Json
 

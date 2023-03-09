@@ -25,4 +25,4 @@ Pour essayer un exercice en cours de développement, il suffit de lui mettre un 
 
 Pour cacher un exercice, il suffit de ne pas lui mettre de ref.
 
-Après avoir créé un fichier aven un uuid ou lorsqu'on met à jour la ref, le titre ou la date, il faut faire `pnpm build:dicos` pour mettre à jour les références de l'exercice.
+Après avoir créé un fichier aven un uuid ou lorsqu'on met à jour la ref, le titre ou la date, il faut faire `pnpm makeJson` (mais on a gardé `pnpm build:dicos` pour ne pas casser l'habitude) pour mettre à jour les références de l'exercice.

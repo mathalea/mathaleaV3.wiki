@@ -1,9 +1,10 @@
 # Principe général
 
- - On clone le dépôt.
- - On exécute `pnpm install` pour mettre à jour toutes les dépendances.
- - On exécute `pnpm start` pour tester le site en local.
- - On exécute `pnpm build:dicos` après la création d'un nouvel exercice
+ - On clone le dépôt https://github.com/mathalea/mathaleaV3 dans un nouveau répertoire.
+ - On ouvre ce répertoire dans son éditeur de code préféré. 
+ - `pnpm install` pour mettre à jour toutes les dépendances.
+ - `pnpm start` pour tester le site en local.
+ - `pnpm makeJson` après la création d'un nouvel exercice
 
 # En-tête des fichiers
 
@@ -12,11 +13,11 @@ Les deux lignes ci-dessous sont à remplir par le développeur.
 
 ```js
 export const ref = '3G20' // En cas d'absence, l'exercice ne sera pas présent dans les menus
-export const uuid = '4efg'
+export const uuid = '4efg' // On obtient un nouvel uuid avec `pnpm getNewUuid`
 ```
 
-La ref, traditionnellement égale au nom du fichier, doit être unique et pourra être modifiée dans le futur.
-L'uuid doit être unique et éternelle.
+La ref, traditionnellement égale au nom du fichier et qui suit une convention pour que l'exercice soit bien rangé, doit être unique et pourra être modifiée dans le futur.
+L'uuid doit être unique et éternelle, on ne le modifie en aucun cas.
 
 Pour obtenir un uuid, il suffit de taper `pnpm getNewUuid` dans le terminal.
 

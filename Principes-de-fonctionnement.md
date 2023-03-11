@@ -37,10 +37,17 @@ Les paramètres globaux
 - components : gestion de l'interface avec les fichiers .svelte 
 - exercices
 - exercicesStatiques : pour toutes les annales
-- interactif : gestion des exercices interactifs
 - json : liste des exercices et traductions
-- lib : tous les fichiers partagés et qui à terme doit remplacer modules
+- lib : tous les fichiers partagés à partir de la v3 et qui à terme doit remplacer modules
 - modules : fichiers partagés en provenance de la v2, ce qui est spécifique à la v3 doit aller dans lib
+
+Lorsqu'on modifie un exercice ou une fonction de modules sans vouloir affecter la v2, il faut faire :
+
+```js
+if (context.versionMathalea > 2) {
+
+}
+```
 
 # Stores
 

@@ -1,5 +1,6 @@
 * Rendre le site responsive (Sylvain)
 * Gérer le this.comment
+* Ajouter une 2e chance pour les exercices interactif quand l'unité est manquante
 * Faire une ébauche graphique de la sortie LaTeX
 * Gérer les tooltips avec sauts de ligne
 * Terminer la gestion de l'affichage des aides

@@ -7,6 +7,7 @@
 * Vérifier le refresh du navigateur sur la page d'aperçu du diaporama
 * Sauvegarder le son préféré (url ou localStorage ?)
 * Ajouter zoom à la page CAN
+* Dans la recherche, ajouter l'exercice avec entrée si la recherche correspond à un identifiant ou s'il n'y a qu'une seule référence 
 * Dans le modal pour la vue élève ajouter le lien (crypté) et le QR-Code
 * Vérifier le refresh du navigateur sur la page d'aperçu du diaporama  
   MAJ => le bouton refresh dans la vue can efface le store et la page est donc vide : à réparer
@@ -39,3 +40,15 @@
 ### Exercices statiques
 
 - Les annales de CRPE post 2022 ont un fond transparent. Est-ce qu'on garde ainsi ?
+
+### Travail du mois de mars
+
+* Responsive de la page d'accueil Mathalea
+* Diaporama avec alternance question / correction 
+* Nettoyage du code
+
+### Travail du printemps
+
+* Page d'accueil Coopmaths.fr 
+* Partie statique, passage sveltekit, mdsvex
+* 

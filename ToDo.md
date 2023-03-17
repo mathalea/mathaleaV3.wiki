@@ -4,6 +4,9 @@
 * Faire une ébauche graphique de la sortie LaTeX
 * Gérer les tooltips avec sauts de ligne
 * Terminer la gestion de l'affichage des aides
+* Vérifier la gestion des polices
+* Fusionner les exercices statiques de la v2 et de la v3 car ils prennent beaucoup de place
+* Fusionner le chargement des exercices la gestion de la lecture des paramètres
 * Vérifier le refresh du navigateur sur la page d'aperçu du diaporama
 * Sauvegarder le son préféré (url ou localStorage ?)
 * Ajouter zoom à la page CAN

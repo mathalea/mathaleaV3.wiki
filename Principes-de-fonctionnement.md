@@ -24,6 +24,16 @@ Les paramètres globaux
 - `es` : réglages pour la vue élève avec un caractère par réglage presMode|setInteractive|isSolutionAccessible|isInteractiveFree
 - `title` : titre pour la vue élève
 
+# Principes de fonctionnement de l'interactivité
+
+- Initialement l'interactivité se faisait exercice par exercice mais avec l'arrivée de la course aux nombres et maintenant les vues élève avec une question par page ou toutes les questions sur la même page il faut gérer la vérification des réponses question par question.
+- Pour ne pas avoir à toucher les exercices provenant de la v2, les fonctions `setReponse` `ajouteChampTexteMathlive`... sont toujours rangées dans `src/modules`.
+- Les composants de la v3 `ExerciceMathalea.svelte`, `ExerciceVueEleve.svelte` et `Eleve.svelte` utilisent la fonction `exerciceInteractif` issue de `src/lib/interactif/interactif.js`.
+- Dans `src/lib/interactif/interactif.js` on retrouve les fonctions `verifExerciceMathLive`, `verifExerciceQcm`... qui s'exécutent au moment de l'appui sur le bouton « Vérifier les réponses »
+- Chaque fonction verifExerciceXXX appelle ensuite une fonction pour vérifier une question.
+- Pour les exercices Mathlive, c'est donc `verifQuestionMathlive` de `src/lib/interactif/mathlive.js` qui vérifie chacune des questions.
+- Si on ajoute &triche dans l'url alors la console affichera les réponses à condition d'être sur localhost, ce qui sera pratique pour le débugage
+
 # Json
 
 - referentiel2022.json (généré par buildJson) pour le menu arborescent avec la liste de tous les exercices

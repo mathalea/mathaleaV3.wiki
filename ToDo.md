@@ -3,7 +3,7 @@
 * Ajouter une 2e chance pour les exercices interactif quand l'unité est manquante
 * Faire une ébauche graphique de la sortie LaTeX
 * Gérer les tooltips avec sauts de ligne :
-  _fait pour les tooltips du menu settings pour les formulaire de type texte_
+  *fait pour les tooltips du menu settings pour les formulaire de type texte*
 * Terminer la gestion de l'affichage des aides
 * Vérifier la gestion des polices
 * Fusionner les exercices statiques de la v2 et de la v3 car ils prennent beaucoup de place

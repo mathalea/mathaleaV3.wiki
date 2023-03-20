@@ -49,6 +49,8 @@
 * Responsive de la page d'accueil Mathalea
 * Diaporama avec alternance question / correction 
 * Nettoyage du code
+* Problème de l'affichage des aides dans la V3 (voir `4p10`)
+* Problème de l'apparition du menu de choix des exos lorsque que de nouvelles données sont chargées ou que le zoom est cliqué.
 
 ### Travail du printemps
 

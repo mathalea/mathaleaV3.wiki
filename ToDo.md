@@ -2,6 +2,7 @@
 * Gérer le this.comment
 * Ajouter une 2e chance pour les exercices interactif quand l'unité est manquante
 * Faire une ébauche graphique de la sortie LaTeX
+* `.katex { font-size: 1em; }` à mettre ailleurs que dans index.html
 * Gérer les tooltips avec sauts de ligne :
   *fait pour les tooltips du menu settings pour les formulaire de type texte*
 * Terminer la gestion de l'affichage des aides

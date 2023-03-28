@@ -9,7 +9,8 @@ La version 3 peut être testée sur [https://coopmaths.fr/beta](https://coopmath
 
 ### Affichage des exercices
 
-- Réparer les vues élève par question avec les exercices statiques
+- Réparer les vues élève par question avec les exercices statiques 
+- Changer le nombre de questions ou des paramètres quand l'exercice est affiché peut créer un bug (exemple avec 3L10-2)
 - Certains exercices ne s'affichent pas (cf 4G12-1)
 - Vérifier les QCM can
 - maths semble ne plus fonctionner de la même manière et être plus strict sur les type (voir 2F10-5 correction alternative). Il faudra vérifier tous les usages de mathjs (qui peuvent sans doute être remplacés).

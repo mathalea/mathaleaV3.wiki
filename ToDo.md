@@ -1,4 +1,5 @@
 * Rendre le site responsive (Sylvain)
+* Mettre un ascenseur pour toute la page à droite
 * Gérer le this.comment
 * Ajouter une 2e chance pour les exercices interactif quand l'unité est manquante
 * Faire une ébauche graphique de la sortie LaTeX

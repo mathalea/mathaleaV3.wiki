@@ -1,4 +1,5 @@
 * Rendre le site responsive (Sylvain)
+* Réparer clicFigure en vue élève
 * Mettre un ascenseur pour toute la page à droite
 * Effet hover des checkbox de settings.svelte à modifier (pour les paramètres sup et suivants)
 * Gérer le this.comment

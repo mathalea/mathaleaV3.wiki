@@ -21,3 +21,13 @@
 ### Recherche
 
 - Les écritures mathématiques ne sont pas rendues par KaTeX
+
+### Exercices CAN qui posent problème
+
+Le plus souvent car le nombre de questions ne peut pas être modifié.
+
+- can2G12
+- can2L05
+- can3L04
+- canC3C05
+- canc3N01

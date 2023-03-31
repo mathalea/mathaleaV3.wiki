@@ -1,48 +1,73 @@
-La version 3 peut être testée sur [https://coopmaths.fr/beta](https://coopmaths.fr/beta)
+La documentation de MathALÉA est séparée en deux parties :
+* vous êtes actuellement dans la partie qui comporte différents tutoriels écrits par la communauté et conçus pour vous aider à développer des exercices sur MathALÉA ;
+* il y en a une autre générée automatiquement à partir des commentaires du code (JSCode) qui détaille les différentes classes et fonctions existantes :        
+   * pour la documentation ne concernant que le contenu mathalea2D : [https://coopmaths.fr/documentation/2d/](https://coopmaths.fr/documentation/2d/),
+* pour la documentation ne concernant que la 3D : [https://coopmaths.fr/documentation/3d/](https://coopmaths.fr/documentation/3d/),
+   * pour la documentation ne concernant que mathaleaInstrumenpoche : [https://coopmaths.fr/documentation/instrumenpoche/](https://coopmaths.fr/documentation/instrumenpoche/)
+   * pour la documentation des outils : [https://coopmaths.fr/documentation/outils/](https://coopmaths.fr/documentation/outils/),
+   * pour les autres fonctions : [https://coopmaths.fr/documentation/tout/](https://coopmaths.fr/documentation/tout/),
 
-# RoadMap
+Si vous avez besoin d'une fonction particulière lorsque vous créez un exercice, vous pouvez jeter un œil à ces documentations pour voir si elle n'a pas déjà été créée.
 
-[Liste des fonctionnalités
-](https://docs.google.com/spreadsheets/d/1fuXCzNlRXuPfhpwlvgWHpp-orGwRHmh57BzXiep00s8/edit#gid=0)
+Différents tutoriels sont accessibles via le panneau de droite, n'hésitez pas à les consulter.
 
-# Bugs connus
+# Guide de première installation
+Le but de ce guide n'est pas de vous guider pas à pas mais de vous faire éviter tous les écueils. Il vous aiguillera à chaque "intersection" mais supposera que vous serez capables de vous en sortir à chaque "ligne droite" comme par exemple que vous serez capables de cliquer sur "suivant" lors des installations (même si c'est écrit en anglais !).
 
-### Affichage des exercices
+Par contre, il est important que vous suiviez chacune de ces étapes, car si vous en oubliez une, vous serez certainement bloqué par une erreur par la suite.
 
-- Réparer les vues élève par question avec les exercices statiques 
-- Changer le nombre de questions ou des paramètres quand l'exercice est affiché peut créer un bug (exemple avec 3L10-2)
-- Certains exercices ne s'affichent pas (cf 4G12-1)
-- Vérifier les QCM can
-- maths semble ne plus fonctionner de la même manière et être plus strict sur les type (voir 2F10-5 correction alternative). Il faudra vérifier tous les usages de mathjs (qui peuvent sans doute être remplacés).
-- Gestion de this.aide
-- Gestion des différents boutons et modaux d'aides des exercices (cf 6I11)
-- Coups de pouce (cf 4A10)
-- MG32
-- Vérifier exo.customResulatat
-- 1E15 (xCas)
-- exercice cliquePoint en vue élève
-- timeStamp pour les exercices avec aide
-- 3F13-1 en vue élève
-- Tous les exercices qui utilisent this.contenu plutôt que la liste des questions
+Le corollaire étant, si vous êtes bloqué par une erreur, passez en revue les points précédents pour vérifier si vous avez bien tout fait.
 
-### Recherche
+## Installation des logiciels
+- Commencer par se créer un compte sur Github.com puis le communiquer à Rémi Angot pour obtenir des droits d'écriture (sauf sur la branche main qui est protégée pour tout le monde). Vous n'avez pas à attendre qu'il le fasse pour faire la suite, alors c'est parti !
+- Installer [Visual Studio Code](https://code.visualstudio.com/Download) ou [VSCodium](https://vscodium.com) (si vous êtes plus débrouillard et voulez une installation sans aucune trace de Microsoft), appelés **VSC** par la suite.
+- Installer NodeJS :
+    - Pour [Windows et MacOS](https://nodejs.org/fr/) (la version LTS).
+    - Pour les distributions **Linux** basées sur Debian (comme Ubuntu), ouvrir un terminal et saisir :
+        - `sudo apt-get install curl apt-transport-https lsb-release`
+        - `sudo curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -`
+        - `sudo apt-get install -y nodejs`
+    - Pour savoir à quoi correspondent les lignes précédentes et savoir comment installer sur les autres distributions [c'est par ici](https://coopmaths.fr/documentation/tutorial-Installer_NodeJS_sur_Linux.html).
+    
+- Installer Git :
+    - [Pour Windows](https://git-scm.com/download/).
+    - Pour **MacOS** :
+        - Commencer par ouvrir un terminal (cliquer sur le LaunchPad et rechercher `Terminal`).
+        - Commencer par installer Homebrew si ce n'est pas déjà fait en copiant-collant cette commande :
+            - `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+            - (ça peut prendre un moment)
+        - Puis installer Git en copiant-collant cette commande : `brew install git`
+    - Pour **Linux**, saisir `sudo apt-get install git` dans un terminal (pour les distributions basées sur Debian comme Ubuntu).
+- Installer [GitKraken](https://www.gitkraken.com/download) (qui semble être le plus populaire parmi nous) ou [GitHub Desktop](https://desktop.github.com/) et se connecter avec le compte GitHub créé précédemment.
 
-- Les écritures mathématiques ne sont pas rendues par KaTeX
+## Paramétrage de VSC (Visual Studio Code)
+- Ouvrir VSC.
+- Il vous proposera très rapidement d'installer le module linguistique pour le traduire en français. Sachez que dans la suite de ce tuto, ce seront les noms anglais qui seront utilisés donc si vous voulez faire le choix de le traduire en français, mieux vaut attendre la fin du tuto ;).
+- Cliquer sur "Source Control" dans le panneau de gauche, puis "Clone Repository" et ensuite sur "Clone from GitHub". [image](https://user-images.githubusercontent.com/85620848/155867784-8db0596a-88be-4ee7-9b03-d484ebee41cb.png)
+- Vous devrez alors vous connecter sur GitHub et autoriser VSC à accéder à votre compte.
+- Rechercher "mathalea" dans la barre du haut et cliquer sur "mathalea/mathalea" qui est le dépôt original (s'il n'y a pas de barre de recherche en haut, cliquer à nouveau sur "Clone Repository"). [image](https://user-images.githubusercontent.com/85620848/155867806-dc9209b8-aef9-4776-a34e-1dc82f13d46c.png)
+- Il faut ensuite choisir dans quel dossier local sera copié le code source de MathALÉA et ensuite laisser la copie se faire tranquillement.
+- Une fois la copie terminée, vous pourrez ouvrir directement le dossier grâce à la notification en bas à droite (si vous n'étiez pas devant l'ordinateur à ce moment là et que vous l'avez loupée, vous pouvez la faire réapparaître avec la toute petite cloche en bas à droite). [image](https://user-images.githubusercontent.com/85620848/155867815-c87e8b88-425d-4b39-8139-2378436ebb27.png)
+- Vous avez maintenant accès au code source de MathALÉA soigneusement copié sur votre ordinateur ! [image](https://user-images.githubusercontent.com/85620848/155867822-9f1af737-61b2-4f92-b0a4-a8f524bfce66.png)
 
-# Propositions d'améliorations
+- Vous pouvez le parcourir rapidement si vous êtes curieux ou continuer le paramétrage :)
+- Installer l’extension [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint).
+- Ouvrir le terminal (CTRL+J pour **Windows** et **Linux** ou CTRL+` pour **Mac**).
+    - Sur **Windows**, le terminal par défaut est **powershell** mais il rend plus compliqué les étapes suivantes, nous allons donc le remplacer par **cmd**. Pour cela :
+        - Cliquer sur la petite flèche qui pointe vers le bas à droite du terminal puis sur "Select Default Profile". [image](https://user-images.githubusercontent.com/85620848/155867829-c422f304-6573-45fc-9c27-72bb3fddc8a1.png)
+        - Cliquer sur Command Prompt dans le menu qui s'affiche puis fermer le terminal actuel grâce à la petite poubelle en bas à droite. [image](https://user-images.githubusercontent.com/85620848/155867834-a6184504-326f-4be8-a4af-a1280e6b469d.png)
+        - Vous pouvez réouvrir un nouveau terminal avec (CTRL+J) et vérifier que ce n'est plus **powershell** mais **cmd** (s'il y a un souci fermez et relancez VSC). [image](https://user-images.githubusercontent.com/85620848/155867840-ee98f8d6-0654-49c1-8cb5-e7a81713a7be.png)
+    - Remarque : Si vous voulez conserver **powershell**, à chaque fois que vous voudrez lancer un script qui commence par `npm` ou `pnpm`, il faudra faire :
+        - `Set-ExecutionPolicy -ExecutionPolicy Unrestricted -Scope CurrentUser` pour enlever la sécurité.
+        - `pnpm votreCommande` pour exécuter votre commande.
+        - `Set-ExecutionPolicy -ExecutionPolicy Restricted -Scope CurrentUser` pour remettre la sécurité.
+- Installer pnpm (uniquement en cas de première installation sur cet ordinateur, si vous tentez de l'installer à nouveau, il vous affichera [un message d'erreur](https://user-images.githubusercontent.com/85620848/155867850-7430b662-369e-4964-92fc-6ea4bf225d85.png) vous prévenant qu'il est déjà installé).
+    - Sur **Windows** il faut être administrateur et saisir `npm install -g pnpm` dans le terminal.
+    - Sur **Mac** et **Linux** il faut le préfixer de `sudo`, ce qui donne `sudo npm install -g pnpm`.
+- De la même façon, saisir `pnpm install` pour installer les dépendances nécessaires (ça prendra un moment si c'est la première fois, faites autre chose en attendant mais ne fermez pas le logiciel pour éviter les problèmes). Il faudra le refaire si vous déplacez le dossier qui contient MathALÉA ou lorsqu'on intégrera de nouveaux outils externes, ce qui n'arrivera pas tous les jours (on préviendra sur Slack).
+Il se peut que l'installation stoppe à cause d'une erreur : "server certificate verification failed". Pour remédier à ce problème vous devez installer (ou réinstaller les certificats sur votre système Linux en tapant `sudo apt-get install --reinstall ca-certificates` dans le terminal. Puis relancez la commande `pnpm i`)
+- Enfin, vous pouvez vérifier que tout fonctionne en lançant `pnpm start` qui va ouvrir votre navigateur par défaut pour afficher (au bout de quelques dizaines de secondes) la dernière version de MathALÉA en développement !
 
-### Vue élève
+Si le site s'affiche bien, félicitations, vous êtes fin prêt·e à participer à ce projet et vous pouvez cliquer sur [Architecture du code](https://github.com/mathalea/mathalea/wiki/Architecture-du-code) pour comprendre comment est structuré le code de MathALÉA ou directement sur [Programmer un exercice](https://github.com/mathalea/mathalea/wiki/Programmer-un-exercice-MathALEA) si vous voulez apprendre à créer votre premier exercice sans plus attendre.
 
-* Une fois les exos choisis, proposer que les questions soient mélangées entre les exos. Ainsi Q2 de exo2 pourraitapparaître avant Q1 de exo1.
-* Dans le mode 'une page par question', empêcher de zapper entre les questions. On impose (ou pas) un ordre des questions.
-* Dans ce même mode, pourquoi ne pas proposer un mode graduel ? On ne peut passer à la question suivante que si la réponse a été vérifiée et est correcte. Si elle n'est pas correcte, alors cette même question est proposée avec de nouvelles données. Cela imposerait aux élèves de lire et comprendre la correction. Ce mode serait le mode "jeu vidéo". On passe à un level plus élevé que si on a réussi le level précédent.
-
-### Exercices CAN qui posent problème
-
-Le plus souvent car le nombre de questions ne peut pas être modifié.
-
-- can2G12
-- can2L05
-- can3L04
-- canC3C05
-- canc3N01
+Sinon, c'est que cette documentation est encore à améliorer et vous êtes invité·e à faire part de vos soucis sur Slack pour qu'on vous aide et qu'on améliore cette documentation ;-)

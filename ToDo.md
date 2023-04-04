@@ -3,6 +3,7 @@
 * Mettre un ascenseur pour toute la page à droite
 * Effet hover des checkbox de settings.svelte à modifier (pour les paramètres sup et suivants)
 * Gérer le this.comment
+* Améliorer l'ordre des exercice (5P14 avant 5P14-1)
 * Prévoir 2 colonnes sur des exercices (comme 6G11-1) en sortie diaporama
 * Ajouter une 2e chance pour les exercices interactif quand l'unité est manquante
 * Faire une ébauche graphique de la sortie LaTeX

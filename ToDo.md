@@ -43,4 +43,19 @@
 
 * Page d'accueil Coopmaths.fr 
 * Partie statique, passage sveltekit, mdsvex
-* 
+
+### Vue LaTeX
+
+Paramétrer exercice par exercice : 
+
+* interligne
+* nombre de colonnes
+* choisir le nombre de questions par colonne ?
+* pouvoir forcer un saut de page avant un exercice 
+
+Paramètres globaux : 
+* forcer noir et blanc
+* changement de fontes
+* changement de marges
+* encadrement ou pas
+* multicolonnes

@@ -18,8 +18,8 @@
 * Vérifier le refresh du navigateur sur la page d'aperçu du diaporama
 * Sauvegarder le son préféré (url ou localStorage ?)
 * Ajouter zoom à la page CAN
+* Afficher les CAN et les annales dans la recherche
 * Ajouter MG32 (pour 3G22)
-* Dans la recherche, ajouter l'exercice avec entrée si la recherche correspond à un identifiant ou s'il n'y a qu'une seule référence 
 * Dans le modal pour la vue élève ajouter le lien (crypté) et le QR-Code
 * Vérifier le refresh du navigateur sur la page d'aperçu du diaporama  
   MAJ => le bouton refresh dans la vue can efface le store et la page est donc vide : à réparer

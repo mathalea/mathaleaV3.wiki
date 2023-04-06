@@ -1,19 +1,12 @@
-* Rendre le site responsive (Sylvain)
 * Réparer clicFigure en vue élève
-* Mettre un ascenseur pour toute la page à droite
 * Effet hover des checkbox de settings.svelte à modifier (pour les paramètres sup et suivants)
-* Gérer le this.comment
 * Améliorer l'ordre des exercice (5P14 avant 5P14-1)
 * Prévoir 2 colonnes sur des exercices (comme 6G11-1) en sortie diaporama
 * Ajouter une 2e chance pour les exercices interactif quand l'unité est manquante
-* Faire une ébauche graphique de la sortie LaTeX
 * `.katex { font-size: 1em; }` à mettre ailleurs que dans index.html
-* Gérer les tooltips avec sauts de ligne :
-  *fait pour les tooltips du menu settings pour les formulaire de type texte*
 * Terminer la gestion de l'affichage des aides
 * Vérifier la gestion des polices
 * Le zoom pourrait changer la taille des images des exercices statiques
-* Fusionner les exercices statiques de la v2 et de la v3 car ils prennent beaucoup de place
 * Fusionner le chargement des exercices la gestion de la lecture des paramètres
 * Vérifier le refresh du navigateur sur la page d'aperçu du diaporama
 * Sauvegarder le son préféré (url ou localStorage ?)

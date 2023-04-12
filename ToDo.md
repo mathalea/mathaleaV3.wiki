@@ -1,6 +1,7 @@
 * Réparer clicFigure en vue élève
 * Effet hover des checkbox de settings.svelte à modifier (pour les paramètres sup et suivants)
 * Améliorer l'ordre des exercice (5P14 avant 5P14-1)
+* Clarifier la différence entre besoinFormulaireNumerique et un besoinOption ou un truc du genre
 * Prévoir 2 colonnes sur des exercices (comme 6G11-1) en sortie diaporama
 * Ajouter une 2e chance pour les exercices interactif quand l'unité est manquante
 * `.katex { font-size: 1em; }` à mettre ailleurs que dans index.html

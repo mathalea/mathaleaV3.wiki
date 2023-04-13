@@ -11,7 +11,7 @@
 * Fusionner le chargement des exercices la gestion de la lecture des paramètres
 * Vérifier le refresh du navigateur sur la page d'aperçu du diaporama
 * Sauvegarder le son préféré (url ou localStorage ?)
-* Ajouter zoom à la page CAN
+* ~~Ajouter zoom à la page CAN~~
 * Afficher les CAN et les annales dans la recherche
 * Ajouter MG32 (pour 3G22)
 * Dans le modal pour la vue élève ajouter le lien (crypté) et le QR-Code

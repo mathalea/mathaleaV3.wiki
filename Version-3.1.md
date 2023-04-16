@@ -1,3 +1,9 @@
+### Intégrations 
+
+- LaboMEP
+- Capytale ?
+
+
 ### Nouveau modèle d’exercice 
 
 - remplacer les sup, sup2… par un objet de réglages qui serait stringifié dans l’URL

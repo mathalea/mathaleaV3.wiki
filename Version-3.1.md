@@ -19,3 +19,8 @@
 - Réfléchir à l’intégration des exercices statiques de lycée 
 - Ajouter une page d’aperçu et de sélection des exercices statiques d’un chapitre (fenêtre modale et panier ?)
 
+### Réorganiser les librairies de fonctions utilisées
+
+- Passage à apiGeom ou à un 2d.js découpé
+- Nouvelles fonctions partagées dans lib/ avec du typescript et un découpage fin (outils.js ne sera gardé que pour les anciens exercices)
+
